@@ -1,9 +1,12 @@
 {
-  "name": "@modelcontextprotocol/server-framer-plugin",
+  "name": "@iflow-mcp/framer-plugin-mcp",
   "version": "0.1.0",
   "description": "MCP server for creating and managing Framer plugins with web3 capabilities",
   "type": "module",
   "main": "build/index.js",
+  "bin": {
+    "framer-plugin-mcp": "build/index.js"
+  },
   "scripts": {
     "build": "tsc && node -e \"require('fs').chmodSync('build/index.js', '755')\"",
     "dev": "tsc -w",
